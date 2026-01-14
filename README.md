@@ -32,4 +32,4 @@ A real-time computer vision–based safety system that detects vehicles behind a
 ## ▶ How to Run
 ```bash
 pip install -r requirements.txt
-python src/main.py
+python BLIND_SPOT_WARNING.ipynb
