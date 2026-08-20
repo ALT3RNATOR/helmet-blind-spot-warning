@@ -22,7 +22,6 @@ A real-time computer vision–based safety system that detects vehicles behind a
 - USB connection (DroidCam)
 - Laptop for processing
 
-
 ## 📐 Methodology
 1. Live video acquisition from smartphone camera
 2. Vehicle detection using YOLOv8
