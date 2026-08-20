@@ -2,6 +2,7 @@
 
 A real-time computer vision–based safety system that detects vehicles behind a two-wheeler rider using a monocular camera and provides audio warnings for left and right blind spots.
 
+
 ## 🚀 Features
 - Real-time vehicle detection using YOLOv8
 - Smartphone camera integration via DroidCam
